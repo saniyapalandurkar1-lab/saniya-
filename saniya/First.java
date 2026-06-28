@@ -1,0 +1,9 @@
+package com.saniya;
+
+public class First {
+  public static void main(String[] args) {
+	  String name = "saniya";
+	  int rollNo = 18;
+	  System.out.print(name+rollNo);
+  }
+}
